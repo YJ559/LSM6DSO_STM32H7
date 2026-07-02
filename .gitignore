@@ -1,0 +1,54 @@
+# STM32CubeIDE
+Debug/
+.cproject
+.mxproject
+.project
+.settings/
+*.launch
+
+# VS Code (user config only)
+.vscode/
+
+# MDK-ARM build outputs
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx
+MDK-ARM/*.uvprojx
+MDK-ARM/H7_LSM6DSO_I2C/
+MDK-ARM/RTE/
+MDK-ARM/DebugConfig/
+MDK-ARM/startup_stm32h743xx.lst
+MDK-ARM/.vscode/
+MDK-ARM/.claude/
+
+# Build outputs
+*.o
+*.d
+*.su
+*.cyclo
+*.hex
+*.bin
+*.elf
+*.map
+*.list
+*.axf
+*.crf
+*.lnp
+*.sct
+*.dep
+*.htm
+*.build_log.*
+
+# Claude AI config
+MDK-ARM/.claude/
+
+# Temp / Debug files
+*.tmp
+FIFO_DEBUG_SUMMARY.md
+command*.txt
+
+# Document files (keep out of repo)
+嵌赛作品设计文档.docx
+FreeRTOS*.md
+
+# Sensitive config (uncomment and create separate file)
+# Credentials in ESP8266.c should be moved to a separate config file
